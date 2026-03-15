@@ -1,13 +1,120 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+body{
+  background:linear-gradient(135deg,#0f0f0f,#1a1a1a);
+  color:#fff;
+}
+
+/* Container */
+.container{
+  width:90%;
+  margin:auto;
+}
+
+/* Header */
+.header{
+  text-align:center;
+  padding:35px 0;
+  margin-bottom:10px;
+  background:linear-gradient(90deg,#ff3c3c,#ff7b00);
+  border-radius:10px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.4);
+}
+
+.header h1{
+  font-size:2.8rem;
+  letter-spacing:2px;
+  color:white;
+  text-shadow:0 3px 8px rgba(0,0,0,0.4);
+}
+
+/* Series grid */
+.series-list{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:25px;
+  padding:25px 0;
+}
+
+/* Card */
+.series-card{
+  background:rgba(255,255,255,0.05);
+  backdrop-filter:blur(6px);
+  border-radius:12px;
+  overflow:hidden;
+  transition:all 0.3s ease;
+  box-shadow:0 6px 18px rgba(0,0,0,0.5);
+}
+
+.series-card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 10px 28px rgba(0,0,0,0.8);
+}
+
+/* Image */
+.series-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+}
+
+/* Title */
+.series-card h3{
+  font-size:1.2rem;
+  margin:12px 12px 4px;
+}
+
+/* Genre */
+.series-card p{
+  margin:3px 12px;
+  font-size:0.9rem;
+  color:#cfcfcf;
+}
+
+/* Platform */
+.available{
+  color:#4CAF50;
+  font-weight:600;
+}
+
+/* Rating Badge */
+.series-card span{
+  display:inline-block;
+  margin:10px 12px 15px;
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:0.85rem;
+  font-weight:bold;
+  background:#222;
+  border:1px solid #444;
+}
+
+/* Star rating */
+.series-card span::before{
+  content:"⭐ ";
+}
+
+/* Coming Soon Badge */
+.series-card span span{
+  background:#ff3c3c;
+  color:white;
+  padding:4px 10px;
+  border-radius:15px;
+  font-size:0.8rem;
+  border:none;
+}
+
+/* Footer */
+footer{
+  text-align:center;
+  margin-top:20px;
+  padding:20px;
+  border-top:1px solid #333;
+  color:#aaa;
+  font-size:0.9rem;
 }
