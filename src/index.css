@@ -118,3 +118,78 @@ footer{
   color:#aaa;
   font-size:0.9rem;
 }
+
+/* ============================= */
+/* Responsive Design */
+/* ============================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+  .header h1{
+    font-size:2.2rem;
+  }
+
+  .series-card img{
+    height:260px;
+  }
+
+  .series-list{
+    gap:20px;
+  }
+
+}
+
+/* Large Phones */
+@media (max-width: 768px) {
+
+  .container{
+    width:95%;
+  }
+
+  .header{
+    padding:25px 10px;
+  }
+
+  .header h1{
+    font-size:1.9rem;
+  }
+
+  .series-card img{
+    height:240px;
+  }
+
+  .series-card h3{
+    font-size:1.1rem;
+  }
+
+  .series-card p{
+    font-size:0.85rem;
+  }
+
+}
+
+/* Small Phones */
+@media (max-width: 480px) {
+
+  .header h1{
+    font-size:1.6rem;
+  }
+
+  .series-list{
+    grid-template-columns:1fr;
+  }
+
+  .series-card img{
+    height:220px;
+  }
+
+  .series-card{
+    border-radius:10px;
+  }
+
+  footer{
+    font-size:0.8rem;
+  }
+
+}
